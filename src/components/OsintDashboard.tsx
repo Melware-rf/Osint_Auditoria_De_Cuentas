@@ -659,6 +659,13 @@ export function OsintDashboard() {
                     : "Bajo"}
               </span>
             </div>
+            <p className="mt-2 text-[11px] leading-relaxed text-zinc-400">
+              {summary.exposureLevel === "high"
+                ? "Exposición alta: múltiples cuentas públicas o brechas activas. Cambia contraseñas, activa 2FA y solicita borrado RGPD."
+                : summary.exposureLevel === "moderate"
+                  ? "Exposición moderada: presencia pública o filtración detectada. Revisa si reutilizas contraseñas y cierra cuentas inactivas."
+                  : "Exposición baja: huella pública mínima. Aun así, revisa cualquier filtración listada."}
+            </p>
           </div>
 
           <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-4">
